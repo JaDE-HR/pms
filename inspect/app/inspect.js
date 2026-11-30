@@ -692,11 +692,15 @@
     $("#vmEps").onclick = e => { const b = e.target.closest("[data-ep]"); if (b && !b.disabled && b.dataset.ep !== vCur) vLoad(b.dataset.ep, 0).catch(err => { $("#vload").hidden = false; $("#vload").textContent = err.message; }); };
     $("#vload").hidden = false; $("#vload").textContent = "영상을 불러오는 중입니다";
     v.pause();
+    // 기본 배속: index.html 의 window.INSPECT.rate = { 모듈키: 배속 } (없으면 1배)
+    const rate = Number((CFG.rate || {})[mod]) || 1;
+    v.defaultPlaybackRate = rate;
     const url = await vFetch(id);
     if (!$("#vmodal") || vCur !== id) return;
     v.src = url;
     v.addEventListener("loadedmetadata", () => {
       if (!meta.length) $("#vmSub").textContent = (n ? n + "편 / " : "") + vLen(v.duration);
+      v.playbackRate = rate;
       v.currentTime = t || 0; v.play().catch(() => {}); vMark();
     }, { once: true });
     // 재생이 실제로 시작될 때까지 "불러오는 중" 을 유지한다 (검은 화면이 보이지 않게)
