@@ -150,6 +150,17 @@ if __name__ == '__main__':
             '     (바꾼 뒤 고객에게 새 비밀번호를 반드시 안내하세요)\n\n'
             '   기록: %s' % (proj, os.path.normpath(RECORD)))
 
+    # 고객사 요청사항: 기한이 뒤 주차로 넘어가는 요청을 그 주차에도 자동으로 넣고 완료 표시를 맞춘다
+    if '--no-carry' not in flags:
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import carry_requests
+            carry_requests.main(proj)
+        except KeyError:
+            pass  # 주간업무 시트가 없는 프로젝트
+        except Exception as e:
+            print('요청사항 이어 붙이기 건너뜀:', e)
+
     pack(proj, pw)
 
     record[proj] = pw
