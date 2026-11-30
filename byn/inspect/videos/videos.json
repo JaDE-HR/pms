@@ -205,12 +205,12 @@
   },
   "pay1": {
    "file": "pay1.bin",
-   "iv": "KirHTOs730DLX2Ci",
-   "size": 8242890,
+   "iv": "kqMGl5lJCFjVjAQN",
+   "size": 7799606,
    "title": "개인급여기본관리",
    "chapters": [
     [
-     3,
+     4,
      "STEP 01 대상자 조회"
     ],
     [
@@ -218,11 +218,11 @@
      "STEP 02 급여기본 확인"
     ],
     [
-     51,
+     52,
      "STEP 03 정보 수정과 저장"
     ],
     [
-     62,
+     64,
      "STEP 04 다시 조회해 확인"
     ]
    ],
@@ -557,8 +557,8 @@
   },
   "pay3": {
    "file": "pay3.bin",
-   "iv": "r5Q43RAPV4baUilR",
-   "size": 9665639,
+   "iv": "ouJYjIuXi9YpC1+S",
+   "size": 10378794,
    "title": "고정급",
    "chapters": [
     [
@@ -574,7 +574,7 @@
      "STEP 03 일반 고정급 추가"
     ]
    ],
-   "length": "1ºÐ 50ÃÊ",
+   "length": "1분 48초",
    "group": "pay_b"
   },
   "pay4": {
@@ -601,8 +601,8 @@
   },
   "pay2": {
    "file": "pay2.bin",
-   "iv": "9FnHbAyL7+aJ8EFa",
-   "size": 19201341,
+   "iv": "K5MMi/QzYmdaykJI",
+   "size": 19699894,
    "title": "연봉관리",
    "chapters": [
     [
@@ -622,15 +622,15 @@
      "STEP 04 월 금액 입력과 저장"
     ],
     [
-     99,
+     98,
      "STEP 05 지급금액업데이트"
     ],
     [
-     123,
+     121,
      "STEP 06 잘못 넣었을 때"
     ]
    ],
-   "length": "2분 53초",
+   "length": "2분 52초",
    "group": "pay_b"
   },
   "apl1": {
@@ -999,8 +999,8 @@
   },
   "pay5": {
    "file": "pay5.bin",
-   "iv": "UwakPCrEncEWExpv",
-   "size": 7971125,
+   "iv": "YSDLArgEzJ2k60Xe",
+   "size": 8037858,
    "title": "급여일관리",
    "chapters": [
     [
@@ -1008,21 +1008,21 @@
      "STEP 01 급여일 조회"
     ],
     [
-     29,
+     28,
      "STEP 02 테스트 급여일 추가"
     ],
     [
-     76,
+     75,
      "STEP 03 저장과 확인"
     ]
    ],
-   "length": "1분 42초",
+   "length": "1분 41초",
    "group": "pay_c"
   },
   "pay6": {
    "file": "pay6.bin",
-   "iv": "/P7Ah6oSSFv2hxsH",
-   "size": 10925172,
+   "iv": "pKGQvZqB67+f4SOI",
+   "size": 10919231,
    "title": "급여계산",
    "chapters": [
     [
@@ -1043,8 +1043,8 @@
   },
   "pay7": {
    "file": "pay7.bin",
-   "iv": "uQ40vFWYegv/fXBX",
-   "size": 6593761,
+   "iv": "rLE7lvQcTuQ4coAv",
+   "size": 6729862,
    "title": "급여변동내역검증",
    "chapters": [
     [
@@ -1052,21 +1052,21 @@
      "STEP 01 변동 내역 조회"
     ],
     [
-     26,
+     25,
      "STEP 02 변동 직원 확인"
     ],
     [
-     53,
+     52,
      "STEP 03 변동 항목 확인"
     ]
    ],
-   "length": "1ºÐ 31ÃÊ",
+   "length": "1분 30초",
    "group": "pay_r"
   },
   "pay8": {
    "file": "pay8.bin",
-   "iv": "4ywT/MIwQX6Xs70o",
-   "size": 4934305,
+   "iv": "siPCnoUTxtX7T7Zj",
+   "size": 4868440,
    "title": "급여대장(기간별)",
    "chapters": [
     [
@@ -1074,21 +1074,21 @@
      "STEP 01 급여대장 조회"
     ],
     [
-     25,
+     24,
      "STEP 02 지급 / 공제 항목"
     ],
     [
-     48,
+     47,
      "STEP 03 계산 결과와 비교"
     ]
    ],
-   "length": "1ºÐ 8ÃÊ",
+   "length": "1분 7초",
    "group": "pay_r"
   },
   "pay9": {
    "file": "pay9.bin",
-   "iv": "yuB3n/tTVpt7lgYJ",
-   "size": 16583393,
+   "iv": "tfbYKhADOgdogsIO",
+   "size": 16577086,
    "title": "급여명세서",
    "chapters": [
     [
@@ -1104,21 +1104,21 @@
      "STEP 03 명세서 출력"
     ],
     [
-     94,
+     95,
      "STEP 04 명세서 공개"
     ],
     [
-     145,
+     146,
      "STEP 05 본인 급여명세서"
     ]
    ],
-   "length": "3ºÐ 19ÃÊ",
+   "length": "3분 20초",
    "group": "pay_r"
   },
   "pay10": {
    "file": "pay10.bin",
-   "iv": "RCdvntCZdNO6Hyt0",
-   "size": 2922476,
+   "iv": "iVDO5EptzeQbYoJv",
+   "size": 2920968,
    "title": "급여이체내역",
    "chapters": [
     [
@@ -1130,7 +1130,7 @@
      "STEP 02 이체 금액 확인"
     ]
    ],
-   "length": "0ºÐ 47ÃÊ",
+   "length": "47초",
    "group": "pay_r"
   },
   "ret1": {
@@ -1153,8 +1153,8 @@
   },
   "ret2": {
    "file": "ret2.bin",
-   "iv": "zGI7ktlcRjFtlkRw",
-   "size": 24364176,
+   "iv": "O/CRxCti7fsmcuzs",
+   "size": 25564142,
    "title": "퇴직금계산",
    "chapters": [
     [
@@ -1170,19 +1170,19 @@
      "STEP 03 계산 결과 확인"
     ],
     [
-     80,
+     96,
      "STEP 04 산정서와 영수증"
     ],
     [
-     112,
+     130,
      "STEP 05 퇴직금재계산"
     ],
     [
-     201,
+     219,
      "STEP 06 확정"
     ]
    ],
-   "length": "3분 39초",
+   "length": "4분 25초",
    "group": "ret"
   },
   "ret3": {
@@ -1245,8 +1245,8 @@
   },
   "dc5": {
    "file": "dc5.bin",
-   "iv": "8w46S31Q9H0LiE/Y",
-   "size": 12015173,
+   "iv": "YcG10nis3H0dRF3I",
+   "size": 12656422,
    "title": "재계산과 마감",
    "chapters": [
     [
@@ -1262,7 +1262,7 @@
      "STEP 03 마감과 마감취소"
     ]
    ],
-   "length": "1분 56초",
+   "length": "2분 5초",
    "group": "dc"
   },
   "dc1": {
@@ -1311,8 +1311,8 @@
   },
   "dc6": {
    "file": "dc6.bin",
-   "iv": "P5/oDMPdfpUd1ELe",
-   "size": 4694480,
+   "iv": "gcKFKv42vVOLvtT9",
+   "size": 4534626,
    "title": "퇴직연금산정내역",
    "chapters": [
     [
@@ -1320,11 +1320,11 @@
      "STEP 01 산정내역 조회"
     ],
     [
-     33,
+     32,
      "STEP 02 누계관리"
     ]
    ],
-   "length": "1분 3초",
+   "length": "1분 2초",
    "group": "dc"
   },
   "apl3": {
@@ -1547,8 +1547,8 @@
   },
   "pay11": {
    "file": "pay11.bin",
-   "iv": "cK9Z5eJ7NYerLZL0",
-   "size": 18930495,
+   "iv": "8hNDU3jNpZnM01+n",
+   "size": 19129282,
    "title": "4대보험 프로세스",
    "chapters": [
     [
@@ -1556,41 +1556,41 @@
      "STEP 01 4대보험 프로세스"
     ],
     [
-     29,
+     28,
      "STEP 02 국민연금 EDI"
     ],
     [
-     94,
+     93,
      "STEP 03 건강보험 EDI"
     ],
     [
-     147,
+     145,
      "STEP 04 예외급 반영 확인"
     ]
    ],
-   "length": "3분 12초",
+   "length": "3분 10초",
    "group": "pay_b"
   },
   "pay12": {
    "file": "pay12.bin",
-   "iv": "uJnjfA5jNJvGBtWp",
-   "size": 10993152,
+   "iv": "SuQ52Lp74cMpQ+i/",
+   "size": 11181479,
    "title": "연차수당",
    "chapters": [
     [
-     4,
+     3,
      "STEP 01 연차 보상 입력"
     ],
     [
-     61,
+     60,
      "STEP 02 급여계산"
     ],
     [
-     92,
+     91,
      "STEP 03 연차수당 확인"
     ]
    ],
-   "length": "2분 14초",
+   "length": "2분 24초",
    "group": "pay_s"
   },
   "pay13": {
@@ -1629,8 +1629,8 @@
   },
   "pay14": {
    "file": "pay14.bin",
-   "iv": "fdPIZiuZzxyXUBOb",
-   "size": 16397120,
+   "iv": "SzbFJMnpaNTqRDnp",
+   "size": 17008386,
    "title": "야크마을 OT수당",
    "chapters": [
     [
@@ -1642,15 +1642,15 @@
      "STEP 02 평일연장 / 평일야간 확인"
     ],
     [
-     107,
+     109,
      "STEP 03 급여계산"
     ],
     [
-     127,
+     128,
      "STEP 04 OT수당 확인"
     ]
    ],
-   "length": "3분 24초",
+   "length": "3분 25초",
    "group": "pay_s"
   },
   "pem2": {
