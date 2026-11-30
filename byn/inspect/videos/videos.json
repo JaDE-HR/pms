@@ -1633,8 +1633,8 @@
   },
   "pay14": {
    "file": "pay14.bin",
-   "iv": "koq38cMGtWMH0mjE",
-   "size": 13032406,
+   "iv": "C/uAY9B3La2Z1MPw",
+   "size": 13194400,
    "title": "야크마을 OT수당",
    "chapters": [
     [
@@ -1646,11 +1646,11 @@
      "STEP 02 평일연장 확인"
     ],
     [
-     80,
+     84,
      "STEP 03 급여계산"
     ],
     [
-     100,
+     103,
      "STEP 04 OT수당 확인"
     ]
    ],
