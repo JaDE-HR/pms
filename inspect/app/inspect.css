@@ -404,8 +404,8 @@ a.brand{text-decoration:none;color:inherit;cursor:pointer}
 /* 모듈 테스트 기한: 제목 / 진척도 카드 옆 빨간 괄호 */
 .due{font-size:1rem;font-weight:700;color:#d92d20;white-space:nowrap}
 .sc-due{height:1.4em;line-height:1.4em;margin-top:.15rem;font-size:.85rem;font-weight:700;color:#ff6b5e;white-space:nowrap}
-.fbtn{display:flex;align-items:center;justify-content:center;gap:.45rem;width:100%;box-sizing:border-box;margin:.45rem 0 0;padding:.55rem .8rem;border:1px solid #14a89a;border-radius:10px;background:#fff;color:#0f8f83;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
-.fbtn i{width:.62rem;height:.7rem;border:2px solid currentColor;border-top:0;border-radius:0 0 2px 2px;position:relative;box-sizing:border-box}
-.fbtn i::before{content:"";position:absolute;left:50%;top:-.38rem;width:2px;height:.55rem;margin-left:-1px;background:currentColor}
-.fbtn:hover{background:#eef8f7}
-.fbtn:disabled{opacity:.6;cursor:wait}
+.dlbtn{display:flex;align-items:center;justify-content:center;gap:.45rem;width:100%;box-sizing:border-box;margin:.45rem 0 0;padding:.55rem .8rem;border:1px solid #14a89a;border-radius:10px;background:#fff;color:#0f8f83;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
+.dlbtn i{width:.62rem;height:.7rem;border:2px solid currentColor;border-top:0;border-radius:0 0 2px 2px;position:relative;box-sizing:border-box}
+.dlbtn i::before{content:"";position:absolute;left:50%;top:-.38rem;width:2px;height:.55rem;margin-left:-1px;background:currentColor}
+.dlbtn:hover{background:#eef8f7}
+.dlbtn:disabled{opacity:.6;cursor:wait}

@@ -149,7 +149,7 @@
     ["#mods", "#tabs"].forEach(q => $(q).addEventListener("click", e => {
       const b = e.target.closest("[data-m]"); if (b) selectMod(b.dataset.m);
     }));
-    document.querySelectorAll(".fbtn").forEach(b => b.addEventListener("click", () => { filter = b.dataset.f; renderRows(); }));
+    document.querySelectorAll(".fbtn[data-f]").forEach(b => b.addEventListener("click", () => { filter = b.dataset.f; renderRows(); }));
     $("#rows").addEventListener("click", onRowClick);
     $("#rows").addEventListener("change", onReview);
     $("#rows").addEventListener("input", e => { if (e.target.matches("textarea[data-item]")) drafts[e.target.dataset.item] = e.target.value; });
@@ -232,7 +232,7 @@
     const cls = reviewed(r) ? "st-reviewed" : "st-" + ST[statusOf(r)].cls;
     return `<article class="row ${cls}" data-id="${esc(r.id)}">
       <div class="who-col"><div class="name">${nameHtml(r.n)}</div>${r.risk ? '<span class="risk">운영 영향</span>' : ""}
-        <div class="place">${r.menu.map(m => { const p = m.split(" > "); const last = p.pop(); return `<div><span class="crumb">${esc(p.join(" > "))}</span><span class="chip">${esc(last)}</span></div>`; }).join("")}<span class="who">${esc(r.who || who || "")}</span>${r.video ? `<button type="button" class="vbtn" data-video="${esc(r.video.id)}" data-t="${Number(r.video.t) || 0}"><i></i>영상 매뉴얼</button>` : ""}${(r.files || []).map(f => `<button type="button" class="fbtn" data-file="${esc(f.id)}"><i></i>${esc(f.label || "첨부 파일 받기")}</button>`).join("")}</div></div>
+        <div class="place">${r.menu.map(m => { const p = m.split(" > "); const last = p.pop(); return `<div><span class="crumb">${esc(p.join(" > "))}</span><span class="chip">${esc(last)}</span></div>`; }).join("")}<span class="who">${esc(r.who || who || "")}</span>${r.video ? `<button type="button" class="vbtn" data-video="${esc(r.video.id)}" data-t="${Number(r.video.t) || 0}"><i></i>영상 매뉴얼</button>` : ""}${(r.files || []).map(f => `<button type="button" class="dlbtn" data-file="${esc(f.id)}"><i></i>${esc(f.label || "첨부 파일 받기")}</button>`).join("")}</div></div>
       <div class="desc"><ol class="steps">${r.steps.map(t => `<li>${lineHtml(t)}</li>`).join("")}</ol>
         <div class="result"><b>기대 결과</b><span>${linesHtml(r.expect)}</span></div>${notesHtml(r.note, r.risk)}</div>
       <div class="check">${testHtml(r)}</div>
@@ -252,7 +252,7 @@
   function renderRows() {
     const m = S.mods.find(x => x.id === mod) || {};
     if (m.prepare) { $("#rows").innerHTML = '<div class="empty prepare">준비중입니다.</div>'; return; }
-    document.querySelectorAll(".fbtn").forEach(b => { b.innerHTML = `${FL[b.dataset.f]}<b>${modRows(mod).filter(r => inFilter(r, b.dataset.f)).length}</b>`; });
+    document.querySelectorAll(".fbtn[data-f]").forEach(b => { b.innerHTML = `${FL[b.dataset.f]}<b>${modRows(mod).filter(r => inFilter(r, b.dataset.f)).length}</b>`; });
     const focus = document.activeElement && document.activeElement.id;
     const list = modRows(mod).filter(matches);
     const groups = [...new Set(list.map(r => r.g))];
@@ -261,7 +261,7 @@
         <div class="cols"><span>항목</span><span>설명</span><span class="ctr">테스트</span><span class="ctr">검수</span><span>의견</span></div>
         ${list.filter(r => r.g === g).map(r => rowHtml(r, m.who)).join("")}</section>`;
     }).join("") : `<div class="empty">이 조건에 해당하는 항목이 없습니다.</div>`;
-    document.querySelectorAll(".fbtn").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === filter)));
+    document.querySelectorAll(".fbtn[data-f]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === filter)));
     if (focus) { const el = document.getElementById(focus); if (el) { el.focus(); if (el.setSelectionRange && el.value) el.setSelectionRange(el.value.length, el.value.length); } }
   }
 
@@ -310,7 +310,7 @@
       put(document.querySelector(`[data-c="${x.id}"]`), "textContent", `${r}/${rows.length}`);
       document.querySelector(`[data-done="${x.id}"]`).hidden = !modDone(x.id);
     });
-    document.querySelectorAll(".fbtn").forEach(b => put(b, "innerHTML", `${FL[b.dataset.f]}<b>${modRows(mod).filter(r => inFilter(r, b.dataset.f)).length}</b>`));
+    document.querySelectorAll(".fbtn[data-f]").forEach(b => put(b, "innerHTML", `${FL[b.dataset.f]}<b>${modRows(mod).filter(r => inFilter(r, b.dataset.f)).length}</b>`));
     renderApprove();
   }
 
