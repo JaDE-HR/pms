@@ -557,8 +557,8 @@
   },
   "pay3": {
    "file": "pay3.bin",
-   "iv": "AvLkQjM75b7GBicg",
-   "size": 8160651,
+   "iv": "r5Q43RAPV4baUilR",
+   "size": 9665639,
    "title": "고정급",
    "chapters": [
     [
@@ -571,10 +571,10 @@
     ],
     [
      55,
-     "STEP 03 고정급 직접 입력"
+     "STEP 03 일반 고정급 추가"
     ]
    ],
-   "length": "1분 34초",
+   "length": "1ºÐ 50ÃÊ",
    "group": "pay_b"
   },
   "pay4": {
@@ -937,8 +937,8 @@
   },
   "bill1": {
    "file": "bill1.bin",
-   "iv": "legqtQhNfQcWEZup",
-   "size": 8263232,
+   "iv": "+fkMpe6lwfG+8JB9",
+   "size": 7967607,
    "title": "급여 전표 집계",
    "chapters": [
     [
@@ -950,11 +950,11 @@
      "STEP 02 전표집계"
     ],
     [
-     60,
+     59,
      "STEP 03 계정별 금액 확인"
     ]
    ],
-   "length": "1분 39초",
+   "length": "1분 35초",
    "group": "bill"
   },
   "bill2": {
@@ -1025,8 +1025,8 @@
   },
   "pay6": {
    "file": "pay6.bin",
-   "iv": "3fPDgouoFbHNV2di",
-   "size": 10029510,
+   "iv": "/P7Ah6oSSFv2hxsH",
+   "size": 10925172,
    "title": "급여계산",
    "chapters": [
     [
@@ -1038,17 +1038,17 @@
      "STEP 02 테스트2 지정과 계산"
     ],
     [
-     71,
+     70,
      "STEP 03 계산 결과 확인"
     ]
    ],
-   "length": "2분 21초",
+   "length": "2분 32초",
    "group": "pay_c"
   },
   "pay7": {
    "file": "pay7.bin",
-   "iv": "wRofI1SfaOuEETmH",
-   "size": 5884434,
+   "iv": "uQ40vFWYegv/fXBX",
+   "size": 6593761,
    "title": "급여변동내역검증",
    "chapters": [
     [
@@ -1060,17 +1060,17 @@
      "STEP 02 변동 직원 확인"
     ],
     [
-     50,
+     53,
      "STEP 03 변동 항목 확인"
     ]
    ],
-   "length": "1분 20초",
+   "length": "1ºÐ 31ÃÊ",
    "group": "pay_r"
   },
   "pay8": {
    "file": "pay8.bin",
-   "iv": "S3+x6UIBLTP4ZkoY",
-   "size": 4886318,
+   "iv": "4ywT/MIwQX6Xs70o",
+   "size": 4934305,
    "title": "급여대장(기간별)",
    "chapters": [
     [
@@ -1078,21 +1078,21 @@
      "STEP 01 급여대장 조회"
     ],
     [
-     24,
+     25,
      "STEP 02 지급 / 공제 항목"
     ],
     [
-     46,
+     48,
      "STEP 03 계산 결과와 비교"
     ]
    ],
-   "length": "1분 6초",
+   "length": "1ºÐ 8ÃÊ",
    "group": "pay_r"
   },
   "pay9": {
    "file": "pay9.bin",
-   "iv": "OMdeMw9x6vccMsuz",
-   "size": 16261221,
+   "iv": "yuB3n/tTVpt7lgYJ",
+   "size": 16583393,
    "title": "급여명세서",
    "chapters": [
     [
@@ -1116,13 +1116,13 @@
      "STEP 05 본인 급여명세서"
     ]
    ],
-   "length": "3분 19초",
+   "length": "3ºÐ 19ÃÊ",
    "group": "pay_r"
   },
   "pay10": {
    "file": "pay10.bin",
-   "iv": "lsPTJAjtNBBs4V/r",
-   "size": 3007996,
+   "iv": "RCdvntCZdNO6Hyt0",
+   "size": 2922476,
    "title": "급여이체내역",
    "chapters": [
     [
@@ -1134,13 +1134,13 @@
      "STEP 02 이체 금액 확인"
     ]
    ],
-   "length": "0분 47초",
+   "length": "0ºÐ 47ÃÊ",
    "group": "pay_r"
   },
   "ret1": {
    "file": "ret1.bin",
-   "iv": "Uq1Q37WSw4PDDxWC",
-   "size": 7956318,
+   "iv": "IcK0aQl9+FlDRKdK",
+   "size": 7780735,
    "title": "퇴직금계산기준",
    "chapters": [
     [
@@ -2301,6 +2301,22 @@
      "name": "종합평가"
     }
    ]
+  }
+ },
+ "files": {
+  "edi_npen": {
+   "file": "edi_npen.bin",
+   "iv": "10p6+rg8l5u9l1SW",
+   "size": 4540,
+   "name": "국민연금_EDI_고지내역_202612_테스트2.xlsx",
+   "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  "edi_hins": {
+   "file": "edi_hins.bin",
+   "iv": "oC96eeNSL8ipAOvY",
+   "size": 4454,
+   "name": "건강보험_EDI_고지내역_202612_테스트2.xlsx",
+   "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
   }
  }
 }
