@@ -1157,28 +1157,32 @@
   },
   "ret2": {
    "file": "ret2.bin",
-   "iv": "64B8t2LkfQ3q9aSz",
-   "size": 12145590,
+   "iv": "KHLSaK/tZAswuidm",
+   "size": 15661623,
    "title": "퇴직금계산",
    "chapters": [
     [
      3,
-     "STEP 01 대상자선정"
+     "STEP 01 퇴직금계산 화면"
     ],
     [
-     35,
-     "STEP 02 계산 결과 확인"
+     31,
+     "STEP 02 대상자선정"
     ],
     [
      58,
-     "STEP 03 산정서와 영수증"
+     "STEP 03 계산 결과 확인"
     ],
     [
-     84,
-     "STEP 04 퇴직금재계산"
+     79,
+     "STEP 04 산정서와 영수증"
+    ],
+    [
+     111,
+     "STEP 05 퇴직금재계산"
     ]
    ],
-   "length": "2분 2초",
+   "length": "2분 28초",
    "group": "ret"
   },
   "ret3": {
