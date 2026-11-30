@@ -1293,8 +1293,8 @@
   },
   "dc2": {
    "file": "dc2.bin",
-   "iv": "XOU8uG/1SHbVZT2X",
-   "size": 9266658,
+   "iv": "Cb/h8JM5QXzgIXNp",
+   "size": 9275866,
    "title": "신규 가입 대상자 등록",
    "chapters": [
     [
@@ -1302,15 +1302,15 @@
      "STEP 01 가입도래 대상자 등록"
     ],
     [
-     52,
+     47,
      "STEP 02 직접 추가"
     ],
     [
-     73,
+     68,
      "STEP 03 가입 정보 입력"
     ]
    ],
-   "length": "1분 52초",
+   "length": "1분 46초",
    "group": "dc"
   },
   "dc6": {
