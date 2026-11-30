@@ -937,8 +937,8 @@
   },
   "bill1": {
    "file": "bill1.bin",
-   "iv": "+fkMpe6lwfG+8JB9",
-   "size": 7967607,
+   "iv": "Gs5XfrQOheie0mI2",
+   "size": 8632642,
    "title": "급여 전표 집계",
    "chapters": [
     [
@@ -946,21 +946,21 @@
      "STEP 01 전표대상 추가"
     ],
     [
-     42,
+     44,
      "STEP 02 전표집계"
     ],
     [
-     59,
+     61,
      "STEP 03 계정별 금액 확인"
     ]
    ],
-   "length": "1분 35초",
+   "length": "1분 47초",
    "group": "bill"
   },
   "bill2": {
    "file": "bill2.bin",
-   "iv": "yDjJa5SoDvga5NaG",
-   "size": 6396084,
+   "iv": "muXLODcHi7mueP+F",
+   "size": 6315437,
    "title": "퇴직충당금 전표 집계",
    "chapters": [
     [
@@ -968,37 +968,33 @@
      "STEP 01 전표대상 추가"
     ],
     [
-     42,
+     49,
      "STEP 02 전표집계"
     ],
     [
-     60,
+     66,
      "STEP 03 계정별 금액 확인"
     ]
    ],
-   "length": "1분 26초",
+   "length": "1분 24초",
    "group": "bill"
   },
   "bill3": {
    "file": "bill3.bin",
-   "iv": "SG9SaQMkuYRh4IMt",
-   "size": 5378670,
-   "title": "일용직 전표 집계",
+   "iv": "EUYkL8BSXpXI8IT5",
+   "size": 7114154,
+   "title": "일용급여 전표 집계",
    "chapters": [
     [
      3,
      "STEP 01 집계된 전표 조회"
     ],
     [
-     27,
+     61,
      "STEP 02 계정별 금액 확인"
-    ],
-    [
-     46,
-     "STEP 03 집계 전일 때만"
     ]
    ],
-   "length": "1분 12초",
+   "length": "1분 40초",
    "group": "bill"
   },
   "pay5": {
@@ -1884,6 +1880,32 @@
    ],
    "length": "3분 43초",
    "group": "pem"
+  },
+  "bill4": {
+   "file": "bill4.bin",
+   "iv": "AFt2zNcuP7IWEqWE",
+   "size": 12298218,
+   "title": "퇴직금지급 전표 집계",
+   "chapters": [
+    [
+     3,
+     "STEP 01 퇴직금계산 결과 확인"
+    ],
+    [
+     42,
+     "STEP 02 전표대상 추가"
+    ],
+    [
+     91,
+     "STEP 03 전표집계"
+    ],
+    [
+     109,
+     "STEP 04 계정별 금액 확인"
+    ]
+   ],
+   "length": "2분 37초",
+   "group": "bill"
   }
  },
  "groups": {
@@ -2108,8 +2130,12 @@
      "name": "퇴직충당금 전표 집계"
     },
     {
+     "id": "bill4",
+     "name": "퇴직금지급 전표 집계"
+    },
+    {
      "id": "bill3",
-     "name": "일용직 전표 집계"
+     "name": "일용급여 전표 집계"
     }
    ]
   },
