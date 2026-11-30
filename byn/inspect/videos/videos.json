@@ -1209,8 +1209,8 @@
   },
   "dc3": {
    "file": "dc3.bin",
-   "iv": "8R+/D88Ke7A7xIU3",
-   "size": 11574734,
+   "iv": "2tlEAFuwkzIDXgoj",
+   "size": 11990386,
    "title": "납입금액산정",
    "chapters": [
     [
@@ -1226,7 +1226,7 @@
      "STEP 03 상세 확인"
     ]
    ],
-   "length": "2분 4초",
+   "length": "2분 9초",
    "group": "dc"
   },
   "dc4": {
@@ -1249,8 +1249,8 @@
   },
   "dc5": {
    "file": "dc5.bin",
-   "iv": "S3zxCXbYMkMI6lIX",
-   "size": 10142317,
+   "iv": "8w46S31Q9H0LiE/Y",
+   "size": 12015173,
    "title": "재계산과 마감",
    "chapters": [
     [
@@ -1258,15 +1258,15 @@
      "STEP 01 급여 금액 바꾸기"
     ],
     [
-     31,
+     58,
      "STEP 02 재계산"
     ],
     [
-     57,
+     84,
      "STEP 03 마감과 마감취소"
     ]
    ],
-   "length": "1분 29초",
+   "length": "1분 56초",
    "group": "dc"
   },
   "dc1": {
