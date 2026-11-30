@@ -232,7 +232,7 @@
     const cls = reviewed(r) ? "st-reviewed" : "st-" + ST[statusOf(r)].cls;
     return `<article class="row ${cls}" data-id="${esc(r.id)}">
       <div class="who-col"><div class="name">${nameHtml(r.n)}</div>${r.risk ? '<span class="risk">운영 영향</span>' : ""}
-        <div class="place">${r.menu.map(m => { const p = m.split(" > "); const last = p.pop(); return `<div><span class="crumb">${esc(p.join(" > "))}</span><span class="chip">${esc(last)}</span></div>`; }).join("")}<span class="who">${esc(r.who || who || "")}</span>${r.video ? `<button type="button" class="vbtn" data-video="${esc(r.video.id)}" data-t="${Number(r.video.t) || 0}"><i></i>영상 매뉴얼</button>` : ""}</div></div>
+        <div class="place">${r.menu.map(m => { const p = m.split(" > "); const last = p.pop(); return `<div><span class="crumb">${esc(p.join(" > "))}</span><span class="chip">${esc(last)}</span></div>`; }).join("")}<span class="who">${esc(r.who || who || "")}</span>${r.video ? `<button type="button" class="vbtn" data-video="${esc(r.video.id)}" data-t="${Number(r.video.t) || 0}"><i></i>영상 매뉴얼</button>` : ""}${(r.files || []).map(f => `<button type="button" class="fbtn" data-file="${esc(f.id)}"><i></i>${esc(f.label || "첨부 파일 받기")}</button>`).join("")}</div></div>
       <div class="desc"><ol class="steps">${r.steps.map(t => `<li>${lineHtml(t)}</li>`).join("")}</ol>
         <div class="result"><b>기대 결과</b><span>${linesHtml(r.expect)}</span></div>${notesHtml(r.note, r.risk)}</div>
       <div class="check">${testHtml(r)}</div>
@@ -394,6 +394,8 @@
   async function onRowClick(e) {
     const vb = e.target.closest("[data-video]");
     if (vb) return openVideo(vb.dataset.video, Number(vb.dataset.t) || 0);
+    const fb = e.target.closest("[data-file]");
+    if (fb) return fileDown(fb);
     const rb = e.target.closest("[data-status]");
     if (rb) return setResult(rb.dataset.item, rb.dataset.status);
     const add = e.target.closest("[data-add]");
@@ -628,6 +630,22 @@
   const ub64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const vcache = {}, vpend = {};
   let vman = null, vkey = null, vkeyPass = "";
+  // 시나리오 첨부 파일 (videos.json files: 영상과 같은 키로 암호화, 비밀번호로 들어온 사람만 받는다)
+  async function fileDown(btn) {
+    const id = btn.dataset.file, txt = btn.innerHTML;
+    try {
+      btn.disabled = true;
+      await videoKey();
+      const meta = (vman.files || {})[id];
+      if (!meta) throw new Error("첨부 파일이 아직 등록되지 않았습니다.");
+      const r = await fetch(VDIR + meta.file + "?v=" + encodeURIComponent(meta.iv)); if (!r.ok) throw new Error("첨부 파일을 받지 못했습니다.");
+      const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: ub64(meta.iv), additionalData: new TextEncoder().encode(id) }, vkey, await r.arrayBuffer());
+      const url = URL.createObjectURL(new Blob([plain], { type: meta.type || "application/octet-stream" }));
+      const link = document.createElement("a"); link.href = url; link.download = meta.name || id; document.body.appendChild(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 5000);
+    } catch (err) { alert(err.message || "첨부 파일을 받지 못했습니다."); }
+    finally { btn.disabled = false; btn.innerHTML = txt; }
+  }
   async function videoKey() {
     if (!vman) { const r = await fetch(VDIR + "videos.json", { cache: "no-store" }); if (!r.ok) throw new Error("영상 목록을 불러오지 못했습니다."); vman = await r.json(); }
     if (vkey && vkeyPass === pass) return vkey;
