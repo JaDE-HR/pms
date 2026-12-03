@@ -348,6 +348,8 @@ a:hover{text-decoration:underline}
 .gb{position:absolute;height:11px;top:50%;transform:translateY(-50%);border-radius:6px}
 .gb.p{background:var(--pkg)}   .gb.p.todo{background:var(--pkg-t)}
 .gb.d{background:var(--dev)}   .gb.d.todo{background:var(--dev-t)}
+.gb.past{background:var(--pkg)}
+.sw.past{background:var(--pkg)}
 .gb.g{background:var(--band);height:16px;border-radius:8px}
 .gwrap{position:relative}
 .nowl{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);z-index:6;
