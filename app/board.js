@@ -868,9 +868,10 @@ function render(DATA, warn){
 
     function cells(){ var c=''; for(var i=0;i<NW;i++) c+='<u'+(msMark[i]?' class="ms"':'')+'></u>'; return c; }
     function live(s,e){ return curWeek>0 && s<=curWeek && e>=curWeek; }
-    /* 막대 색 : 완료만 진한색, 진행중·예정은 연한색(아직 끝나지 않았으므로) */
+    /* 막대 색 : 기간이 이미 지난 작업은 파란색(past), 그 외 완료는 진한색, 진행중·예정은 연한색 */
     function bar(it,k){
-      return '<div class="gb '+k+(it.st==='done'?'':' todo')+'" style="left:'+((it.s-1)/NW*100)
+      var past = curWeek>0 && it.e<curWeek;
+      return '<div class="gb '+k+(past?' past':(it.st==='done'?'':' todo'))+'" style="left:'+((it.s-1)/NW*100)
         +'%;width:'+(span(it)/NW*100)+'%" title="'+esc(it.n)+' / '+md(weeks[it.s-1].s)+'~'+md(weeks[it.e-1].e)+'"></div>';
     }
     var rows='';
@@ -897,7 +898,8 @@ function render(DATA, warn){
 
     $('g-lg').innerHTML='<span><i class="sw g"></i>모듈 전체 구간</span>'
       + (hasDev ? '<span><span class="pair"><i class="sw p"></i><i class="sw d"></i></span>진행 구간 (패키지 / 추가개발)</span>'
-                : '<span><i class="sw p"></i>진행 구간</span>');
+                : '<span><i class="sw p"></i>진행 구간</span>')
+      + '<span><i class="sw past"></i>지난 일정</span>';
     $('gantt').innerHTML='<div class="gwrap"><div class="ghead">'
       +(nl!==null ? '<span class="nowtag" style="'+lpos+'">오늘 '+md(today)+'</span>' : '')+h+'</div>'
       +rows+(nl!==null ? '<div class="nowl" style="'+lpos+'"></div>' : '')+'</div>';
