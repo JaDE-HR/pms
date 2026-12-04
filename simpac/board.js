@@ -8,6 +8,8 @@
      · WBS 작업을 한 줄씩 나열한 완료 목록을 보여주고, 그 완료율을 전체 진척률로 씁니다
      · 모듈·작업 이름이 WBS 행과 같으면 간트 막대의 완료 표시도 진척 시트를 따릅니다
      · 스타일은 같은 폴더의 board.simpac.css (공용 board.css 뒤에 덧붙여 읽습니다)
+     · 산출물 링크가 .enc 로 끝나면 암호화한 첨부로 보고, 잠금 비밀번호로 풀어서 내려받습니다 (simpac.2)
+       저장소가 Public 이라 첨부를 평문으로 두면 주소만 알면 누구나 받는다 — simpac/seal_file.py 로 만든다
 
    데이터는 프로젝트 폴더의 파일 하나에서 읽습니다.
 
@@ -31,10 +33,11 @@
 (function(){
 'use strict';
 
-var VER = '1.11.1-simpac.1';   /* 공용 버전 - 포크 차수. 화면 하단에 찍혀 포크임이 보인다 */
+var VER = '1.11.1-simpac.2';   /* 공용 버전 - 포크 차수. 화면 하단에 찍혀 포크임이 보인다 */
 var CFG = window.BOARD || {};
 var DAY = 86400000;
 var UNLOCKED = false;   /* 잠금을 통과했는가 (셸을 다시 그린 뒤 상태 복원용) */
+var DOC_PW = '';        /* 잠금 비밀번호 — 암호화한 첨부(.enc)를 풀 때 다시 쓴다. 어디에도 저장하지 않는다 */
 
 /* 시트 탭 이름 = 표준 계약. 바꾸면 전 프로젝트가 깨집니다. */
 var SRC = ['설정','WBS','패키지진척','진척','마일스톤','일정','주간업무','녹화본','산출물','이슈','요건','확인요청'];
@@ -1255,15 +1258,42 @@ function render(DATA, warn){
   if($('p-doc')){
     $('docs').innerHTML='<thead><tr><th>구분</th><th>문서명</th><th>배포일</th><th>담당</th><th>상태</th></tr></thead><tbody>'
       +DATA.docs.map(function(d){
-        var u=safeUrl(d.url), ext=/^https?:/i.test(u);
-        var nm = u ? '<a class="dl" href="'+u+'"'+(ext?' target="_blank" rel="noopener"':' download')+'>'
-                     +esc(d.name)+'<u>'+(ext?'열기':'다운로드')+'</u></a>' : esc(d.name);
+        var u=safeUrl(d.url), ext=/^https?:/i.test(u), sealed=!ext && /\.enc$/i.test(u);
+        /* .enc = 암호화한 첨부 — 링크로 바로 받지 않고 클릭 때 풀어서 내려준다 */
+        var nm = !u ? esc(d.name)
+          : sealed ? '<a class="dl" href="#" data-enc="'+u+'">'+esc(d.name)+'<u>다운로드</u></a>'
+          : '<a class="dl" href="'+u+'"'+(ext?' target="_blank" rel="noopener"':' download')+'>'
+              +esc(d.name)+'<u>'+(ext?'열기':'다운로드')+'</u></a>';
         var cls={done:'blue',doing:'red',todo:'line',hold:'yellow'}[d.st];
         return '<tr><td class="mn">'+esc(d.cat)+'</td><td>'+nm+'</td>'
           +'<td class="mn">'+esc(d.date||'—')+'</td><td class="mn">'+esc(d.owner||'')+'</td>'
           +'<td><span class="tag '+cls+'">'+({done:'배포',doing:'작성중',todo:'예정',hold:'보류'}[d.st])+'</span></td></tr>'; }).join('')
       +'</tbody>';
     if($('n-doc')) $('n-doc').textContent=DATA.docs.filter(function(d){ return d.st==='done'; }).length+'/'+DATA.docs.length;
+    /* 암호화한 첨부 받기 — 받을 파일 이름 = 경로의 마지막 이름에서 .enc 를 뗀 것 */
+    $('docs').addEventListener('click', function(ev){
+      var a=ev.target.closest && ev.target.closest('a[data-enc]'); if(!a) return;
+      ev.preventDefault();
+      if(a.getAttribute('aria-busy')==='true') return;
+      var src=a.getAttribute('data-enc');
+      var name=decodeURIComponent(src.split('#')[0].split('?')[0].split('/').pop()).replace(/\.enc$/i,'');
+      var tag=a.querySelector('u'), label=tag?tag.textContent:'';
+      a.setAttribute('aria-busy','true'); if(tag) tag.textContent='받는 중';
+      fetch(src, { cache:'no-cache' })
+        .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.arrayBuffer(); })
+        .then(function(buf){ return PLAIN ? buf : decrypt(buf, DOC_PW); })
+        .then(function(plain){
+          var url=URL.createObjectURL(new Blob([plain], { type:'application/octet-stream' }));
+          var t=document.createElement('a'); t.href=url; t.download=name;
+          document.body.appendChild(t); t.click(); t.remove();
+          setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+        })
+        .catch(function(e){
+          if(window.console && console.error) console.error('[현황판] 첨부를 받지 못했습니다: '+(e && e.message ? e.message : e));
+          window.alert('파일을 받지 못했습니다. 새로고침한 뒤 다시 시도해 주세요.');
+        })
+        .then(function(){ a.removeAttribute('aria-busy'); if(tag) tag.textContent=label; });
+    });
   }
 
   /* ── 확인요청 ── */
@@ -1349,6 +1379,7 @@ function render(DATA, warn){
 function boot(password, onBadPw){
   loadWorkbook(password).then(function(t){
     UNLOCKED = true;
+    DOC_PW = password || '';
     if(!SRC.some(function(k){ return t[k] && t[k].length; })){
       fail('데이터 파일에서 읽을 내용이 없습니다.',
         '데이터 엑셀 안에 <code>설정</code> · <code>WBS</code> 시트가 있는지 확인해 주세요. '
