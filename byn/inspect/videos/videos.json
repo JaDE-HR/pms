@@ -1883,8 +1883,8 @@
   },
   "bill4": {
    "file": "bill4.bin",
-   "iv": "AFt2zNcuP7IWEqWE",
-   "size": 12298218,
+   "iv": "r95FyU8NaShm/ch1",
+   "size": 11026662,
    "title": "퇴직금지급 전표 집계",
    "chapters": [
     [
@@ -1892,19 +1892,19 @@
      "STEP 01 퇴직금계산 결과 확인"
     ],
     [
-     42,
+     33,
      "STEP 02 전표대상 추가"
     ],
     [
-     91,
+     83,
      "STEP 03 전표집계"
     ],
     [
-     109,
+     101,
      "STEP 04 계정별 금액 확인"
     ]
    ],
-   "length": "2분 37초",
+   "length": "2분 26초",
    "group": "bill"
   }
  },
