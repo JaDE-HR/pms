@@ -24,7 +24,7 @@
 (function(){
 'use strict';
 
-var VER = '1.12.1';
+var VER = '1.12.2';
 var CFG = window.BOARD || {};
 var DAY = 86400000;
 var UNLOCKED = false;   /* 잠금을 통과했는가 (셸을 다시 그린 뒤 상태 복원용) */
@@ -509,10 +509,12 @@ function build(t){
     return { mod:String(r['모듈']||'').trim()||'기타',
              date:nd(r['일자']),
              topic:String(r['내용']||'').trim()||'사용자 교육',
-             who:String(r['참여자']||'').split(/[,;\n]/).map(function(x){ return x.trim(); }).filter(Boolean),
+             note:String(r['비고']||r['참여자']||'').split(/\n/).map(function(x){ return x.trim(); }).filter(Boolean),
              title:String(r['제목']||'').trim(),
-             url:String(r['링크']||'').trim() };
+             url:String(r['링크']||'').trim(),
+             stat:String(r['상태']||'').trim() };
   }).filter(function(x){ return x.title || x.url || x.date; });
+  D.recordings.forEach(function(x){ x.done = x.stat ? x.stat==='등록' : !!x.url; });
 
   if(t['산출물']) D.docs = t['산출물'].map(function(r){
     return { cat:r['구분']||'', name:r['문서명']||'', date:fmtDate(r['배포일']),
@@ -1145,13 +1147,13 @@ function render(DATA, warn){
           +(k===0?'<td class="grp" rowspan="'+byMod[mod].length+'"><span class="rmod '
                   +(MC[mod]||'m-sys')+'">'+esc(mod)+'</span></td>':'')
           +'<td class="mn">'+dtxt+'</td><td class="mn">'+esc(r.topic)+'</td>'
-          +'<td class="mn">'+((r.who&&r.who.length)?r.who.map(esc).join('<br>'):'—')+'</td>'
           +'<td>'+link+'</td>'
-          +'<td>'+(u?'<span class="tag blue">등록</span>':'<span class="tag line">예정</span>')+'</td></tr>';
+          +'<td class="mn">'+((r.note&&r.note.length)?r.note.map(esc).join('<br>'):'—')+'</td>'
+          +'<td>'+(r.done?'<span class="tag blue">등록</span>':'<span class="tag line">'+esc(r.stat||'예정')+'</span>')+'</td></tr>';
       });
     });
-    $('recs').innerHTML='<thead><tr><th>모듈</th><th>일자</th><th>내용</th><th>참여자</th><th>링크</th><th>상태</th></tr></thead><tbody>'+rows+'</tbody>';
-    var done=R.filter(function(r){ return !!r.url; }).length;
+    $('recs').innerHTML='<thead><tr><th>모듈</th><th>일자</th><th>내용</th><th>링크</th><th>비고</th><th>상태</th></tr></thead><tbody>'+rows+'</tbody>';
+    var done=R.filter(function(r){ return r.done; }).length;
     $('rec-m').textContent=done+' / '+R.length+'회차 등록, '+order.length+'개 모듈';
     if($('n-rec')) $('n-rec').textContent=done+'/'+R.length;
   })();
