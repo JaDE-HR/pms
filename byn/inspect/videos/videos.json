@@ -1918,6 +1918,32 @@
    ],
    "length": "2분 26초",
    "group": "bill"
+  },
+  "apl14": {
+   "file": "apl14.bin",
+   "iv": "0BYCMpZkSaot06zg",
+   "size": 9862113,
+   "title": "주소변경 신청",
+   "chapters": [
+    [
+     4,
+     "STEP 01 주소변경 신청"
+    ],
+    [
+     59,
+     "STEP 02 HR결재"
+    ],
+    [
+     84,
+     "STEP 03 조직장 결재"
+    ],
+    [
+     101,
+     "인사기본 확인"
+    ]
+   ],
+   "length": "1분 56초",
+   "group": "apl_h"
   }
  },
  "groups": {
