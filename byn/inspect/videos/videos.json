@@ -635,8 +635,8 @@
   },
   "apl1": {
    "file": "apl1.bin",
-   "iv": "sjJQB1DI74uBojqy",
-   "size": 32219483,
+   "iv": "8PbtCzyQrw1fHRsA",
+   "size": 29676028,
    "title": "신청서 생성 및 결재선 기준",
    "chapters": [
     [
@@ -644,25 +644,25 @@
      "STEP 01 신청서 추가"
     ],
     [
-     48,
+     55,
      "STEP 02 신청서 연결"
     ],
     [
-     115,
+     123,
      "STEP 03 기본결재선"
     ],
     [
-     198,
+     193,
      "STEP 04 HR결재와 승인"
     ]
    ],
-   "length": "4분 27초",
+   "length": "4분 6초",
    "group": "apl_s"
   },
   "apl2": {
    "file": "apl2.bin",
-   "iv": "FOMFCHlcVcJwt6L0",
-   "size": 16652516,
+   "iv": "7fDRxiJeqZVRJDem",
+   "size": 16499505,
    "title": "신청서 옵션 설정",
    "chapters": [
     [
@@ -678,7 +678,7 @@
      "STEP 03 메일참조"
     ]
    ],
-   "length": "2분 14초",
+   "length": "2분 16초",
    "group": "apl_s"
   },
   "hr1": {
@@ -1329,21 +1329,21 @@
   },
   "apl3": {
    "file": "apl3.bin",
-   "iv": "5o3UZin7luJPVXG5",
-   "size": 5233351,
+   "iv": "7I3O/pqpxlE0vPEK",
+   "size": 5311934,
    "title": "사전근무 신청서",
    "chapters": [
     [
-     3,
+     7,
      "STEP 01 사전근무 신청"
     ],
     [
-     46,
+     51,
      "STEP 02 반영 확인"
     ]
    ],
    "group": "apl_t",
-   "length": "1분 17초"
+   "length": "1분 21초"
   },
   "apl4": {
    "file": "apl4.bin",
@@ -1419,8 +1419,8 @@
   },
   "apl8": {
    "file": "apl8.bin",
-   "iv": "JmMAq75eSTyPR7dU",
-   "size": 9019235,
+   "iv": "y9eqLXKePo5H6y9G",
+   "size": 9091406,
    "title": "연차휴가 신청서",
    "chapters": [
     [
@@ -1428,24 +1428,24 @@
      "STEP 01 연차휴가 신청서 작성"
     ],
     [
-     31,
+     35,
      "STEP 02 확인하고 신청"
     ],
     [
-     62,
+     66,
      "STEP 03 1차 결재"
     ],
     [
-     88,
+     92,
      "STEP 04 2차 결재"
     ],
     [
-     103,
+     105,
      "일근태 확인"
     ]
    ],
    "group": "apl_t",
-   "length": "2분 2초"
+   "length": "2분 3초"
   },
   "apl9": {
    "file": "apl9.bin",
@@ -1507,8 +1507,8 @@
   },
   "apl12": {
    "file": "apl12.bin",
-   "iv": "f+a18Zym+qj4Z2E5",
-   "size": 6968903,
+   "iv": "2s9Jfi304DZNaAOh",
+   "size": 6962056,
    "title": "제증명 신청",
    "chapters": [
     [
@@ -1525,7 +1525,7 @@
     ]
    ],
    "group": "apl_h",
-   "length": "1분 38초"
+   "length": "1분 39초"
   },
   "apl13": {
    "file": "apl13.bin",
