@@ -1401,8 +1401,8 @@
   },
   "apl7": {
    "file": "apl7.bin",
-   "iv": "uHMGFSfvWZq+4nG2",
-   "size": 5035965,
+   "iv": "neZuhhVBO1Wbm4vU",
+   "size": 5344322,
    "title": "출장/외근 신청서",
    "chapters": [
     [
@@ -1410,12 +1410,12 @@
      "STEP 01 외근 신청"
     ],
     [
-     60,
+     51,
      "STEP 02 반영 확인"
     ]
    ],
    "group": "apl_t",
-   "length": "1분 14초"
+   "length": "1분 20초"
   },
   "apl8": {
    "file": "apl8.bin",
