@@ -259,7 +259,8 @@ body{margin:0}
 .approve-hint{font-size:.88rem;color:var(--muted)}
 .approve .btn:disabled{background:#b9c3ce;border-color:#b9c3ce;color:#fff;cursor:not-allowed}
 .approved{font-weight:700;color:var(--st-ok);background:var(--st-ok-bg);padding:.4rem .9rem;border-radius:.5rem}
-.sc-done{display:inline-block;margin-left:.3rem;padding:.02rem .45rem;border-radius:.3rem;background:#2997ff;color:#fff;font-size:.72rem;font-weight:700}
+.sc-l{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem}
+.sc-done{display:inline-block;padding:.3rem .5rem;line-height:1;border-radius:.3rem;background:#2997ff;color:#fff;font-size:.72rem;font-weight:700}
 @media (max-width:1100px){.cols,.row{grid-template-columns:9rem minmax(0,1fr)}}
 
 /* ── v3: 테스트 칸 + 검수 칸 ───────────────────────── */
