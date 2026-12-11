@@ -121,11 +121,16 @@ def main(proj):
             for w2 in order[i + 1: order.index(tw) + 1]:
                 if w2 not in period or period[w2][1] < TODAY:
                     continue
+                # 같은 제목이 더 늦은 기한 덩어리에 이미 있으면 기한이 미뤄진 것 — 옛 기한으로 다시 넣지 않는다
+                later = {x[0] for t in texts[w2] if (due_of(t) or (0, 0)) > due for x in segments(t)}
+                todo = [x for x in segments(src) if x[0] not in later]
+                if segments(src) and not todo:
+                    continue
                 hit = [k for k, t in enumerate(texts[w2]) if due_of(t) == due]
                 if hit:
                     k = hit[0]
                     have = {x[0] for x in segments(texts[w2][k])}
-                    more = [x for x in segments(src) if x[0] not in have]
+                    more = [x for x in todo if x[0] not in have]
                     if more:
                         texts[w2][k] += ''.join('<br>' + x[2] for x in more)
                         added.append((w2, due, [x[0] for x in more]))
@@ -137,8 +142,11 @@ def main(proj):
                         if d2 and d2 > due:
                             pos = k
                             break
-                    texts[w2].insert(pos, src)
-                    added.append((w2, due, [x[0] for x in segments(src)]))
+                    new = src
+                    if len(todo) < len(segments(src)):
+                        new = src[:ITEM.search(src).start()] + '<br>'.join(x[2] for x in todo)
+                    texts[w2].insert(pos, new)
+                    added.append((w2, due, [x[0] for x in todo]))
 
     # 상태 적용 + 기한 순 정렬(같은 기한은 원래 순서) + 쓰기
     changed = 0
