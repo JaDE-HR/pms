@@ -1667,72 +1667,68 @@
   },
   "pem2": {
    "file": "pem2.bin",
-   "iv": "ZbIS0JN/bLNix4Gv",
-   "size": 14178262,
-   "title": "평가 준비",
+   "iv": "WJL5fnjIkQ3Nbozx",
+   "size": 19935095,
+   "title": "2편 평가지와 대상자",
    "chapters": [
     [
      3,
-     "STEP 01 평가단위 선택"
+     "STEP 01 대상자그룹 조건"
     ],
     [
-     19,
-     "STEP 02 가중치설정"
+     48,
+     "STEP 02 대상자 직접 등록"
     ],
     [
-     35,
-     "STEP 03 일정관리"
+     95,
+     "STEP 03 평가지 만들기"
     ],
     [
-     54,
-     "STEP 04 대상자관리"
+     137,
+     "STEP 04 대상자생성"
     ],
     [
-     110,
-     "STEP 05 평가자 / 조정자 확인"
-    ],
-    [
-     147,
-     "STEP 06 평가항목관리"
+     177,
+     "STEP 05 추가 버튼으로 넣기"
     ]
    ],
-   "length": "2분 48초",
+   "length": "3�� 26��",
    "group": "pem"
   },
   "pem5": {
    "file": "pem5.bin",
-   "iv": "gwrW0ZW+B922wLuZ",
-   "size": 13103515,
-   "title": "성향제거와 등급산정",
+   "iv": "ER4XGpGY2VVH+rt1",
+   "size": 13849228,
+   "title": "5편 점수 계산과 최종 결과 업로드",
    "chapters": [
     [
      3,
-     "STEP 01 평가자성향제거 열기"
+     "STEP 01 점수계산"
     ],
     [
-     28,
-     "STEP 02 1차 점수와 성향제거 후 점수"
+     37,
+     "STEP 02 평가결과관리"
     ],
     [
-     66,
-     "STEP 03 성향제거 실행 버튼"
+     60,
+     "STEP 03 사업부별 표준편차 계산"
     ],
     [
-     102,
-     "STEP 04 점수/등급산정"
+     133,
+     "STEP 04 최종 결과 업로드"
     ]
    ],
-   "length": "2분 34초",
+   "length": "2�� 50��",
    "group": "pem"
   },
   "pem8": {
    "file": "pem8.bin",
-   "iv": "9sXdR6sXU9Bgt34A",
-   "size": 12397681,
-   "title": "종합평가",
+   "iv": "OAaK8qbq5sRiL6Ec",
+   "size": 13438553,
+   "title": "8편 종합평가",
    "chapters": [
     [
-     4,
+     3,
      "STEP 01 업적평가(종합) 가중치"
     ],
     [
@@ -1740,157 +1736,161 @@
      "STEP 02 업적평가(종합) 참고 점수"
     ],
     [
-     48,
+     47,
      "STEP 03 업적평가(업로드) 매트릭스 등급"
     ],
     [
-     103,
+     109,
      "STEP 04 종합평가(최종)"
     ],
     [
-     140,
+     153,
      "STEP 05 평가결과조회"
     ]
    ],
-   "length": "2분 43초",
+   "length": "2�� 57��",
    "group": "pem"
   },
   "pem1": {
    "file": "pem1.bin",
-   "iv": "vBgEt3I64nQNX8MT",
-   "size": 16036992,
-   "title": "평가 기준 확인",
+   "iv": "WAW8eN77HY9/Lxf+",
+   "size": 22727617,
+   "title": "1편 평가 만들기",
    "chapters": [
     [
      3,
-     "STEP 01 평가척도관리"
+     "STEP 01 평가연도 추가"
     ],
     [
-     36,
-     "STEP 02 평가항목관리"
+     37,
+     "STEP 02 평가단위 추가"
     ],
     [
-     65,
-     "STEP 03 평가지구성관리"
+     80,
+     "STEP 03 기준복사"
     ],
     [
-     79,
-     "STEP 04 평가대상자그룹관리"
+     129,
+     "STEP 04 일정 바꾸기"
     ],
     [
-     114,
-     "STEP 05 평가구성"
+     158,
+     "STEP 05 합의 / 평가 차수 바꾸기"
     ]
    ],
-   "length": "2분 46초",
+   "length": "4�� 12��",
    "group": "pem"
   },
   "pem3": {
    "file": "pem3.bin",
-   "iv": "afcBrsQlHlgviwYk",
-   "size": 14974064,
-   "title": "목표 수립",
+   "iv": "0rt8I6ktRleYMOzd",
+   "size": 21377178,
+   "title": "3편 목표 수립",
    "chapters": [
     [
      3,
-     "STEP 01 목표설정개시 확인"
+     "STEP 01 목표수립 대상자생성"
     ],
     [
-     75,
-     "STEP 02 목표및계획수립"
+     54,
+     "STEP 02 평가항목생성"
     ],
     [
-     152,
-     "STEP 03 목표및계획합의"
+     102,
+     "STEP 03 전체개시"
+    ],
+    [
+     124,
+     "STEP 04 목표및계획수립"
+    ],
+    [
+     183,
+     "STEP 05 목표및계획합의"
     ]
    ],
-   "length": "3분 24초",
+   "length": "3�� 35��",
    "group": "pem"
   },
   "pem4": {
    "file": "pem4.bin",
-   "iv": "KDak6uJQfy3kG2kF",
-   "size": 17050576,
-   "title": "평가 수행",
+   "iv": "GPz98OuPWClzz4ss",
+   "size": 14822544,
+   "title": "4편 평가 수행",
    "chapters": [
     [
      3,
-     "STEP 01 평가개시 확인"
+     "STEP 01 평가자생성"
     ],
     [
-     78,
-     "STEP 02 본인평가수행"
+     43,
+     "STEP 02 평가개시"
     ],
     [
-     126,
-     "STEP 03 평가자평가수행"
+     55,
+     "STEP 03 본인평가수행"
+    ],
+    [
+     79,
+     "STEP 04 평가자평가수행"
     ]
    ],
-   "length": "3분 32초",
+   "length": "2�� 10��",
    "group": "pem"
   },
   "pem6": {
    "file": "pem6.bin",
-   "iv": "6kzWvrPRUPKLYTQZ",
-   "size": 23021842,
-   "title": "조정 / 결과 / 이의제기",
+   "iv": "5yYCFubU2FemWhRw",
+   "size": 10100969,
+   "title": "6편 결과 조회와 이의제기",
    "chapters": [
     [
      3,
-     "STEP 01 조정자 확인"
+     "STEP 01 평가결과조회"
     ],
     [
-     38,
-     "STEP 02 평가조정"
+     45,
+     "STEP 02 이의제기개시"
     ],
     [
-     117,
-     "STEP 03 평가결과관리"
+     65,
+     "STEP 03 평가이의신청서"
     ],
     [
-     134,
-     "STEP 04 평가결과조회"
-    ],
-    [
-     162,
-     "STEP 05 이의제기개시"
-    ],
-    [
-     195,
-     "STEP 06 평가이의신청서"
+     85,
+     "STEP 04 신청 결과 확인"
     ]
    ],
-   "length": "4분 12초",
+   "length": "1�� 48��",
    "group": "pem"
   },
   "pem7": {
    "file": "pem7.bin",
-   "iv": "v7C3BpLHG7xz1KUM",
-   "size": 18521416,
-   "title": "역량평가",
+   "iv": "Qo1DwmXKiafJOtXr",
+   "size": 15617586,
+   "title": "7편 역량평가",
    "chapters": [
     [
      3,
      "STEP 01 역량평가 진행단계"
     ],
     [
-     42,
+     41,
      "STEP 02 평가개시"
     ],
     [
-     83,
+     66,
      "STEP 03 본인평가"
     ],
     [
-     117,
+     101,
      "STEP 04 평가자평가"
     ],
     [
-     158,
+     143,
      "STEP 05 평가결과"
     ]
    ],
-   "length": "3분 43초",
+   "length": "3�� 4��",
    "group": "pem"
   },
   "bill4": {
@@ -2372,11 +2372,11 @@
    "eps": [
     {
      "id": "pem1",
-     "name": "평가 기준 확인"
+     "name": "평가 만들기"
     },
     {
      "id": "pem2",
-     "name": "평가 준비"
+     "name": "평가지와 대상자"
     },
     {
      "id": "pem3",
@@ -2388,11 +2388,11 @@
     },
     {
      "id": "pem5",
-     "name": "성향제거와 등급산정"
+     "name": "점수 계산과 최종 결과 업로드"
     },
     {
      "id": "pem6",
-     "name": "조정 / 결과 / 이의제기"
+     "name": "결과 조회와 이의제기"
     },
     {
      "id": "pem7",
