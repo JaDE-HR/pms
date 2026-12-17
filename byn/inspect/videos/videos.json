@@ -2015,8 +2015,8 @@
   },
   "edu2": {
    "file": "edu2.bin",
-   "iv": "h7Qt5Uvko4kJ5TPd",
-   "size": 9077181,
+   "iv": "o+D/fmVD5s/QnMjd",
+   "size": 9966371,
    "title": "2편 사내교육 신청",
    "chapters": [
     [
@@ -2032,17 +2032,17 @@
      "STEP 03 조직장 결재"
     ],
     [
-     86,
+     87,
      "STEP 04 신청 결과 확인"
     ]
    ],
-   "length": "1�� 50��",
+   "length": "1�� 58��",
    "group": "edu"
   },
   "edu3": {
    "file": "edu3.bin",
-   "iv": "km9gtiBgqYO17kNt",
-   "size": 13166849,
+   "iv": "IkSJMmpuv9yDL3r2",
+   "size": 14205330,
    "title": "3편 교육 이수보고",
    "chapters": [
     [
@@ -2058,17 +2058,17 @@
      "STEP 03 결재 3단계"
     ],
     [
-     131,
+     132,
      "STEP 04 이수 확인"
     ]
    ],
-   "length": "2�� 38��",
+   "length": "2�� 50��",
    "group": "edu"
   },
   "edu4": {
    "file": "edu4.bin",
-   "iv": "1g4i6Dd2lRzCZM5r",
-   "size": 12446692,
+   "iv": "FnwpNlh/ZNDRAjlN",
+   "size": 13587515,
    "title": "4편 사외교육 신청",
    "chapters": [
     [
@@ -2076,19 +2076,19 @@
      "STEP 01 사외 교육 신청서 작성"
     ],
     [
-     56,
+     57,
      "STEP 02 결재 3단계"
     ],
     [
-     98,
+     100,
      "STEP 03 교육과정 자동 생성"
     ],
     [
-     120,
+     132,
      "STEP 04 교육이력과 이수보고"
     ]
    ],
-   "length": "2�� 23��",
+   "length": "2�� 35��",
    "group": "edu"
   },
   "edu5": {
@@ -2111,6 +2111,32 @@
     ]
    ],
    "length": "1�� 37��",
+   "group": "edu"
+  },
+  "edu6": {
+   "file": "edu6.bin",
+   "iv": "3jkn8EM7HoXDLP09",
+   "size": 9062072,
+   "title": "6편 교육과정 업로드",
+   "chapters": [
+    [
+     3,
+     "STEP 01 양식 받기"
+    ],
+    [
+     27,
+     "STEP 02 엑셀 작성"
+    ],
+    [
+     81,
+     "STEP 03 업로드와 저장"
+    ],
+    [
+     105,
+     "STEP 04 교육과정관리에서 확인"
+    ]
+   ],
+   "length": "1�� 56��",
    "group": "edu"
   }
  },
@@ -2564,6 +2590,10 @@
     {
      "id": "edu5",
      "name": "개인교육이력과 본인 교육이력"
+    },
+    {
+     "id": "edu6",
+     "name": "교육과정 업로드"
     }
    ]
   }
