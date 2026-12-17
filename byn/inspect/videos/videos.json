@@ -1723,8 +1723,8 @@
   },
   "pem8": {
    "file": "pem8.bin",
-   "iv": "OAaK8qbq5sRiL6Ec",
-   "size": 13438553,
+   "iv": "4RiEzw2tEaG/S3/b",
+   "size": 21625282,
    "title": "8편 종합평가",
    "chapters": [
     [
@@ -1746,15 +1746,23 @@
     [
      153,
      "STEP 05 평가결과조회"
+    ],
+    [
+     173,
+     "STEP 06 종합 등급 공개"
+    ],
+    [
+     225,
+     "STEP 07 직원 인사정보에서 확인"
     ]
    ],
-   "length": "2�� 57��",
+   "length": "4�� 20��",
    "group": "pem"
   },
   "pem1": {
    "file": "pem1.bin",
-   "iv": "WAW8eN77HY9/Lxf+",
-   "size": 22727617,
+   "iv": "XsXLh2bOtA5LvWvh",
+   "size": 22512681,
    "title": "1편 평가 만들기",
    "chapters": [
     [
@@ -1778,7 +1786,7 @@
      "STEP 05 합의 / 평가 차수 바꾸기"
     ]
    ],
-   "length": "4�� 12��",
+   "length": "4�� 11��",
    "group": "pem"
   },
   "pem3": {
@@ -1839,8 +1847,8 @@
   },
   "pem6": {
    "file": "pem6.bin",
-   "iv": "5yYCFubU2FemWhRw",
-   "size": 10100969,
+   "iv": "aZK1QBDZFviBvocZ",
+   "size": 12078254,
    "title": "6편 결과 조회와 이의제기",
    "chapters": [
     [
@@ -1856,11 +1864,11 @@
      "STEP 03 평가이의신청서"
     ],
     [
-     85,
+     111,
      "STEP 04 신청 결과 확인"
     ]
    ],
-   "length": "1�� 48��",
+   "length": "2�� 15��",
    "group": "pem"
   },
   "pem7": {
