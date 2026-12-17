@@ -1986,6 +1986,132 @@
    ],
    "length": "3분 26초",
    "group": "pem"
+  },
+  "edu1": {
+   "file": "edu1.bin",
+   "iv": "ecJZUHONdnY2KkMO",
+   "size": 13698688,
+   "title": "1편 교육과정과 설문지",
+   "chapters": [
+    [
+     3,
+     "STEP 01 설문지 추가"
+    ],
+    [
+     39,
+     "STEP 02 문항 만들기"
+    ],
+    [
+     75,
+     "STEP 03 교육과정 등록"
+    ],
+    [
+     120,
+     "STEP 04 이수보고 필수와 설문지"
+    ]
+   ],
+   "length": "2�� 37��",
+   "group": "edu"
+  },
+  "edu2": {
+   "file": "edu2.bin",
+   "iv": "h7Qt5Uvko4kJ5TPd",
+   "size": 9077181,
+   "title": "2편 사내교육 신청",
+   "chapters": [
+    [
+     3,
+     "STEP 01 신청할 수 있는 교육 확인"
+    ],
+    [
+     20,
+     "STEP 02 사내 교육 신청서 작성"
+    ],
+    [
+     68,
+     "STEP 03 조직장 결재"
+    ],
+    [
+     86,
+     "STEP 04 신청 결과 확인"
+    ]
+   ],
+   "length": "1�� 50��",
+   "group": "edu"
+  },
+  "edu3": {
+   "file": "edu3.bin",
+   "iv": "km9gtiBgqYO17kNt",
+   "size": 13166849,
+   "title": "3편 교육 이수보고",
+   "chapters": [
+    [
+     3,
+     "STEP 01 이수보고 가능 시점"
+    ],
+    [
+     33,
+     "STEP 02 교육 보고서 작성"
+    ],
+    [
+     89,
+     "STEP 03 결재 3단계"
+    ],
+    [
+     131,
+     "STEP 04 이수 확인"
+    ]
+   ],
+   "length": "2�� 38��",
+   "group": "edu"
+  },
+  "edu4": {
+   "file": "edu4.bin",
+   "iv": "1g4i6Dd2lRzCZM5r",
+   "size": 12446692,
+   "title": "4편 사외교육 신청",
+   "chapters": [
+    [
+     3,
+     "STEP 01 사외 교육 신청서 작성"
+    ],
+    [
+     56,
+     "STEP 02 결재 3단계"
+    ],
+    [
+     98,
+     "STEP 03 교육과정 자동 생성"
+    ],
+    [
+     120,
+     "STEP 04 교육이력과 이수보고"
+    ]
+   ],
+   "length": "2�� 23��",
+   "group": "edu"
+  },
+  "edu5": {
+   "file": "edu5.bin",
+   "iv": "KA69UlPhq/0JaXPt",
+   "size": 9093001,
+   "title": "5편 개인교육이력과 본인 교육이력",
+   "chapters": [
+    [
+     3,
+     "STEP 01 교육이력 추가"
+    ],
+    [
+     44,
+     "STEP 02 이수 처리"
+    ],
+    [
+     62,
+     "STEP 03 본인 교육이력"
+    ]
+   ],
+   "length": "1�� 37��",
+   "group": "edu"
   }
  },
  "groups": {
@@ -2413,6 +2539,31 @@
     {
      "id": "pem9",
      "name": "승진관리"
+    }
+   ]
+  },
+  "edu": {
+   "title": "교육관리",
+   "eps": [
+    {
+     "id": "edu1",
+     "name": "교육과정과 설문지"
+    },
+    {
+     "id": "edu2",
+     "name": "사내교육 신청"
+    },
+    {
+     "id": "edu3",
+     "name": "교육 이수보고"
+    },
+    {
+     "id": "edu4",
+     "name": "사외교육 신청"
+    },
+    {
+     "id": "edu5",
+     "name": "개인교육이력과 본인 교육이력"
     }
    ]
   }
