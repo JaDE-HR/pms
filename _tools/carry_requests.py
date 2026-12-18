@@ -115,6 +115,9 @@ def main(proj):
                 continue
             y = period[w][0].year
             day = dt.date(y + (1 if due[0] < period[w][0].month - 6 else 0), due[0], due[1])
+            # 기한이 이미 지난 덩어리는 다시 채우지 않는다 (지운 항목이 되살아나는 것 방지)
+            if day < TODAY:
+                continue
             tw = week_of(day)
             if not tw or order.index(tw) <= i:
                 continue
