@@ -12,3 +12,18 @@ _passwords.local.md
 *.local.md
 *.local.json
 *.local.key
+
+# 🔴 고객사 폴더의 평문 문서는 커밋하지 않는다 (저장소 Public · Pages 가 그대로 서빙).
+#    첨부는 _tools/seal_file.py <키> <파일> 로 암호화해서 <키>/docs/*.enc 로만 올린다.
+/*/**/*.xlsx
+/*/**/*.xls
+/*/**/*.csv
+/*/**/*.pdf
+/*/**/*.doc
+/*/**/*.docx
+/*/**/*.ppt
+/*/**/*.pptx
+/*/**/*.hwp
+/*/**/*.hwpx
+/*/**/*.zip
+!/template/*.xlsx
