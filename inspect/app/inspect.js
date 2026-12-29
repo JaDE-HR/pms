@@ -1,5 +1,6 @@
 // JaDE 검수 시트 표준 앱. 전 고객사가 함께 쓴다. 고객사별 값은 각 index.html 의 window.INSPECT 에만 둔다.
 //   window.INSPECT = { key: "<프로젝트키>", api: "https://<worker 주소>" }
+//   reviewOnly: true 면 진척도 칸에 테스트 건수를 빼고 검수 건수만 보인다
 // 흐름: 테스트(정상 = 검수 자동 체크 / 오류) → JaDE 조치 완료 → 재테스트 정상 → 모듈 검수 완료(자동)
 // 시나리오와 기록은 저장 API 에서 비밀번호가 맞을 때만 받아온다. 이 파일에는 고객사 정보가 없다.
 (() => {
@@ -301,12 +302,12 @@
     const n = live.length, rv = reviewOf(live), p = pctOf(live), c = countOf(live);
     const put = (el, prop, v) => { if (el && el[prop] !== v) el[prop] = v; };
     put($("#pAll"), "textContent", String(p)); $("#bAll").style.width = p + "%";
-    put($("#sAll"), "innerHTML", `<span>테스트 ${passOf(live)}/${n}</span><span>검수 ${rv}/${n}</span>${c.issue ? `<span>오류 ${c.issue}</span>` : ""}`);
+    put($("#sAll"), "innerHTML", `${CFG.reviewOnly ? "" : `<span>테스트 ${passOf(live)}/${n}</span>`}<span>검수 ${rv}/${n}</span>${c.issue ? `<span>오류 ${c.issue}</span>` : ""}`);
     S.mods.filter(x => !x.prepare).forEach(x => {
       const rows = modRows(x.id), r = reviewOf(rows), t = passOf(rows), cc = countOf(rows), pp = pctOf(rows);
       put(document.querySelector(`[data-p="${x.id}"]`), "textContent", String(pp));
       document.querySelector(`[data-b="${x.id}"]`).style.width = pp + "%";
-      put(document.querySelector(`[data-s="${x.id}"]`), "innerHTML", `<span>테스트 ${t}/${rows.length}</span><span>검수 ${r}/${rows.length}</span>${cc.issue ? `<span>오류 ${cc.issue}</span>` : ""}`);
+      put(document.querySelector(`[data-s="${x.id}"]`), "innerHTML", `${CFG.reviewOnly ? "" : `<span>테스트 ${t}/${rows.length}</span>`}<span>검수 ${r}/${rows.length}</span>${cc.issue ? `<span>오류 ${cc.issue}</span>` : ""}`);
       put(document.querySelector(`[data-c="${x.id}"]`), "textContent", `${r}/${rows.length}`);
       document.querySelector(`[data-done="${x.id}"]`).hidden = !modDone(x.id);
     });
