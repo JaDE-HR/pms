@@ -33,7 +33,7 @@
 (function(){
 'use strict';
 
-var VER = '1.11.1-simpac.2';   /* 공용 버전 - 포크 차수. 화면 하단에 찍혀 포크임이 보인다 */
+var VER = '1.11.1-simpac.3';   /* 공용 버전 - 포크 차수. 화면 하단에 찍혀 포크임이 보인다 */
 var CFG = window.BOARD || {};
 var DAY = 86400000;
 var UNLOCKED = false;   /* 잠금을 통과했는가 (셸을 다시 그린 뒤 상태 복원용) */
@@ -716,6 +716,16 @@ function render(DATA, warn){
     (logo ? '<img class="cl" src="'+logo+'"'+logoStyleAttr(false)+' alt="'+esc(P.client||P.name)+'">'
           : (P.client ? '<b>'+esc(P.client)+'</b>' : ''))
     + '<em></em><img class="hcg" src="'+HCG_LOGO+'" alt="'+esc(P.vendor)+'">';
+
+  /* 로고를 누르면 데이터를 다시 받아 첫 화면(첫 탭 / 맨 위)으로 — 검수 사이트와 같은 동작, 비밀번호는 다시 묻지 않는다 */
+  (function(){
+    var br=$('brand'); if(!br) return;
+    br.setAttribute('role','button'); br.setAttribute('tabindex','0');
+    br.title='처음 화면으로'; br.style.cursor='pointer';
+    function home(e){ if(e) e.preventDefault(); window.scrollTo(0,0); boot(DOC_PW); }
+    br.addEventListener('click',home);
+    br.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' ') home(e); });
+  })();
 
   $('stamp').textContent='기준일 '+ymd(today)+(curWeek?' / '+curWeek+'주차':' / 착수 전');
   var dd=$('dday');
