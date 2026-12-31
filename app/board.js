@@ -1130,7 +1130,7 @@ function render(DATA, warn){
 
   /* ── 교육 녹화본 ── */
   if($('p-rec')) (function(){
-    var MC={'조직/인사':'m-org','평가':'m-eval','근태':'m-att','급여/세무':'m-pay',
+    var MC={'조직/인사':'m-org','평가':'m-eval','근태':'m-att','급여/세무':'m-pay','급여/퇴직':'m-pay',
             '교육':'m-edu','신청서':'m-req','모바일':'m-sys','시스템':'m-sys'};
     var DOW=['일','월','화','수','목','금','토'];
     var R=DATA.recordings||[];
