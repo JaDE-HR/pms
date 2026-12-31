@@ -306,7 +306,7 @@ function objectify(rows){
 }
 
 /* 상태값 · 날짜 · 숫자 정규화 */
-var ST={ '완료':'done','진행중':'doing','진행':'doing','예정':'todo','대기':'todo',
+var ST={ '완료':'done','진행중':'doing','진행':'doing','수정중':'doing','예정':'todo','대기':'todo',
          '보류':'hold',
          '배포':'done','작성중':'doing','회신완료':'done','확인완료':'done','회신':'done' };
 function st(v){ return ST[String(v).trim()] || 'todo'; }
@@ -546,7 +546,7 @@ function build(t){
      ⇒ 어느 칸을 보일지는 시트를 만드는 쪽(생성기)이 정한다. */
   if(t['요건']){
     D.devItems = t['요건'].map(function(r){
-      return { no:r['No']||r['no']||'', cat:r['구분']||'', name:r['요건명']||'',
+      return { no:r['No']||r['no']||'', cat:r['구분']||'', name:r['요건명']||'', fix:r['상태']==='수정중',
                md:num(r['M/D']||r['MD'],0), owner:r['담당']||'', st:st(r['상태']),
                ps:fmtDate(r['계획시작']||''), pe:fmtDate(r['계획종료']||''),
                rv:r['설계검토서']||'', rp:r['개발완료보고서']||'',
@@ -1114,7 +1114,7 @@ function render(DATA, warn){
           +'<td class="r">'+(x.md||x.md===0?x.md:'')+'</td>'   /* 0 M/D 도 0 으로 표기 */
           +(hasPlan?'<td class="mn">'+planTxt(x)+'</td>':'')
           +(col.owner?'<td class="mn">'+esc(x.owner||'')+'</td>':'')
-          +'<td><span class="tag '+cls+'">'+({done:'완료',doing:'진행중',todo:'대기',hold:'보류'}[x.st])+'</span></td>'
+          +'<td><span class="tag '+cls+'">'+(x.fix?'수정중':{done:'완료',doing:'진행중',todo:'대기',hold:'보류'}[x.st])+'</span></td>'
           +(col.rv?'<td class="ctr">'+docLink(x.rv, x.rvs)+'</td>':'')
           +(col.rp?'<td class="ctr">'+docLink(x.rp)+'</td>':'')+'</tr>'; }).join('')
       +'</tbody>'
